@@ -1,3 +1,19 @@
+> [!IMPORTANT]
+> **Repositori Arsip Generasi Awal (`v1.0 Altair` — `v2.3.2 Baham`)**
+>
+> Repositori ini merupakan titik inisiasi awal **PA SINOVA Starter Kit**. Pengembangan aktif, pembaruan keamanan, optimasi performa, dan rilis terbaru dilanjutkan sepenuhnya di repositori resmi kami:
+>
+> 👉 **[`kang-devlp/pa-wordpress-sinova-starter`](https://github.com/kang-devlp/pa-wordpress-sinova-starter)** · 🚀 **[Unduh Rilis Terbaru (`v3.0 — Canopus`)](https://github.com/kang-devlp/pa-wordpress-sinova-starter/releases/latest)**
+>
+> | Generasi | Versi | Codename Bintang | Status Repositori |
+> | :--- | :--- | :--- | :--- |
+> | Generasi Fondasi | `v1.x` | **Altair** | Arsip di repositori ini |
+> | Generasi Penyempurnaan | `v2.0 – v2.6.5` | **Baham** | `v2.0–v2.3.2` di sini · lanjut `v2.4–v2.6.5` di **`kang-devlp`** |
+> | Generasi Sekarang | `v3.0` | **Canopus** | Aktif di **[`kang-devlp/pa-wordpress-sinova-starter`](https://github.com/kang-devlp/pa-wordpress-sinova-starter)** |
+> | Generasi Masa Depan | `v4.0` | **Dubhe** | Roadmap di **[`kang-devlp/pa-wordpress-sinova-starter`](https://github.com/kang-devlp/pa-wordpress-sinova-starter)** |
+
+---
+
 # PA WordPress SINOVA Starter Kit (SK Dirjen Badilag 2722/2026)
 
 Paket *starter* **gratis & open source** (Lisensi MIT) untuk membangun dan menata website resmi **Pengadilan Agama** berbasis **WordPress** (PHP 8.1+, disarankan 8.2/8.3) sesuai standar **SK Dirjen Badilag 2722/2026** dan **SK KMA 2-144/2022**.
