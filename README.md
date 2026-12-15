@@ -106,9 +106,18 @@ Paket *starter* **gratis & open source** (Lisensi MIT) untuk membangun dan menat
 
 ---
 
+## Tech Stack & Arsitektur
+
+- **Platform Target:** WordPress (`6.2+` s.d. `7.0`) di atas PHP `8.1+` (disarankan `8.2`/`8.3`) dengan tema dasar **Astra**.
+- **Arsitektur Modul:** PHP modular (`wordpress-mu-plugins/` + `wordpress-plugin-wrapper/`), JavaScript vanilla & CSS lokal tanpa ketergantungan Google Fonts CDN maupun *page builder* berat, serta opsi sinkronisasi HMAC REST API dari aplikasi internal **Laravel + Inertia Vue 3** (`laravel-sinova-panel/`) dan skrip cron SIPP (`scripts/sipp-push-example.php`).
+- **Otomasi Build & Rilis:** Skrip packaging ZIP (`scripts/build-plugin-zip.sh`) dan GitHub Actions workflow (`.github/workflows/release-plugin.yml`).
+
+---
+
 ## Struktur Repositori
 
 ```text
+├── .github/workflows/                     # Otomasi rilis paket plugin ZIP
 ├── dist/pa-sinova-starter.zip             # Paket plugin WordPress siap upload (1-klik)
 ├── version.json                           # Manifest versi untuk Update 1-Klik dari GitHub
 ├── wordpress-mu-plugins/                  # 6 file inti PHP + assets/cctv-aco.gif
@@ -117,5 +126,11 @@ Paket *starter* **gratis & open source** (Lisensi MIT) untuk membangun dan menat
 ├── scripts/build-plugin-zip.sh            # Skrip pembuat ulang dist/pa-sinova-starter.zip
 ├── scripts/sipp-push-example.php          # Contoh skrip push otomatis jadwal sidang dari SIPP lokal
 ├── docs/                                  # Screenshot & panduan migrasi Joomla
-└── laravel-sinova-panel/                  # Opsional: integrasi panel internal Laravel
+└── laravel-sinova-panel/                  # Opsional: integrasi panel internal Laravel + .env.example
 ```
+
+---
+
+## Lisensi
+
+Proyek ini dirilis di bawah lisensi [MIT](LICENSE).

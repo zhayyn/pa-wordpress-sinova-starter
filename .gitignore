@@ -1,5 +1,8 @@
 .env
+.env.*
+!.env.example
 *.key
+*.log
 sinova-sync.key
 sinova-wp-gateway.json
 wp-config.php
