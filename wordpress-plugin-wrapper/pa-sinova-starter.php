@@ -6,7 +6,7 @@
  * Version: 2.3.2
  * Requires at least: 6.2
  * Requires PHP: 8.1
- * Author: M. Agus Hayyudin
+ * Author: juru-maker.
  * License: MIT
  * Text Domain: pa-sinova-starter
  */
@@ -115,7 +115,7 @@ add_filter('plugins_api', static function ($result, $action, $args) {
         'name'          => 'PA SINOVA Starter Kit (Portal Resmi Pengadilan Agama)',
         'slug'          => 'pa-sinova-starter',
         'version'       => (string) ($upd['latest'] ?? (defined('PA_SINOVA_STARTER_VERSION') ? PA_SINOVA_STARTER_VERSION : '2.2.0')),
-        'author'        => '<a href="https://github.com/kang-devlp">M. Agus Hayyudin</a>',
+        'author'        => '<a href="https://github.com/kang-devlp">juru-maker.</a>',
         'homepage'      => 'https://github.com/' . (defined('PA_SINOVA_GITHUB_REPO') ? PA_SINOVA_GITHUB_REPO : 'kang-devlp/pa-wordpress-sinova-starter'),
         'requires'      => '6.2',
         'requires_php'  => (string) ($upd['requires_php'] ?? '8.1'),
